@@ -2,6 +2,30 @@
 
 In this section, we highlight the papers, blogs, pre-trained models, and open-source codes from IBM Research's TSFM group.
 
+## 📊 TSFM Overall Statistics
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center"><strong style="font-size: 24px; color: #333;">HF Downloads</strong></td>
+    <td align="center"><strong style="font-size: 24px; color: #333;">Github Stars</strong></td>
+    <td align="center"><strong style="font-size: 24px; color: #333;">Github Forks</strong></td>
+    <td align="center"><strong style="font-size: 24px; color: #333;">Citations</strong></td>
+    <td align="center"><strong style="font-size: 24px; color: #333;">Blogs/Media/Articles</strong></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://img.shields.io/badge/1.1 Million+-000000?style=for-the-badge&logo=hack-the-box&logoColor=white" alt="Downloads"></td>
+    <td align="center"><img src="https://img.shields.io/badge/2500+-2F4F4F?style=for-the-badge&logo=starship&logoColor=white" alt="Stars"></td>
+    <td align="center"><img src="https://img.shields.io/badge/480+-4B0082?style=for-the-badge&logo=github&logoColor=white" alt="Forks"></td>
+    <td align="center"><img src="https://img.shields.io/badge/1700+-8B0000?style=for-the-badge&logo=read-the-docs&logoColor=white" alt="Citations"></td>
+    <td align="center"><img src="https://img.shields.io/badge/15-4682B4?style=for-the-badge&logo=blogger&logoColor=white" alt="Blogs"></td>
+  </tr>
+</table>
+
+</div>
+
+
 ## HuggingFace releases
 
 ### Pre-trained models
@@ -109,6 +133,7 @@ We sincerely thank all the tutors for dedicating their valuable time to analyzin
 <!-- 1. [PatchTST — A Step Forward in Time Series Forecasting (June 24, 2023)](https://pub.towardsai.net/patchtst-a-step-forward-in-time-series-forecasting-13a8e8f53feb) -->
 
 ## Model-wise List of Opensource Implementations
+🚀 _**Stars: 2500+, Forks: 480+**_ (as of 26 Aug 2024) 🚀
 
 | Model   | Repository   | Stars | Forks | Comment |
 |------------|------------|------------|------------|------------|
@@ -121,3 +146,5 @@ We sincerely thank all the tutors for dedicating their valuable time to analyzin
 | PatchTST | [yuqinie98/PatchTST](https://github.com/yuqinie98/PatchTST) | 1.5k | 256 | From the authors |
 | TST | [tsai](https://timeseriesai.github.io/tsai/models.tst.html) | -- | -- | -- |
 | TST | [mvts_transformer]() | 734 | 171 | From the authors |
+
+[-- indicates that our model is included in the library, but there is currently no capability to track stars at the individual model level.]
