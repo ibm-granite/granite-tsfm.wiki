@@ -2,7 +2,7 @@
 
 In this section, we highlight the papers, blogs, pre-trained models, and open-source codes from IBM Research's TSFM group.
 
-## 📊 TSFM Overall Statistics
+
 
 <div align="center">
 
