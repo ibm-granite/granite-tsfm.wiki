@@ -96,6 +96,7 @@ We sincerely thank all the blog authors for dedicating their valuable time to an
 
 ### From External Authors
 
+- **August 28, 2024**: [Exclusive: IBM Explains New ‘TinyTimeMixer’ AI](https://www.techopedia.com/exclusive-ibm-explains-new-tinytimemixer-ai)
 
 - **August 23, 2024**: [IBM reveals why its "tiny" AI models punch well above their weight](https://www.thestack.technology/ibm-tiny-time-mixer-ai/)
   
