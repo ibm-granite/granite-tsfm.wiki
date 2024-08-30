@@ -97,7 +97,8 @@ We sincerely thank all the blog authors for dedicating their valuable time to an
 ### External Blogs/Media/Articles
 
 - **August 29, 2024 [Forbes]:** [IBM Improves Generative AI Forecasting Using Time, Not Just Attention](https://www.forbes.com/sites/tiriasresearch/2024/08/29/ibm-improves-generative-ai-forecasting-using-time-not-just-attention/)
-- **August 28, 2024**: [Exclusive: IBM Explains New ‘TinyTimeMixer’ AI](https://www.techopedia.com/exclusive-ibm-explains-new-tinytimemixer-ai)
+
+- **August 28, 2024 [Techopedia]:**: [Exclusive: IBM Explains New ‘TinyTimeMixer’ AI](https://www.techopedia.com/exclusive-ibm-explains-new-tinytimemixer-ai)
 
 - **August 23, 2024 [The Stack]:**: [IBM reveals why its "tiny" AI models punch well above their weight](https://www.thestack.technology/ibm-tiny-time-mixer-ai/)
   
@@ -109,7 +110,7 @@ We sincerely thank all the blog authors for dedicating their valuable time to an
 
 - **June 11, 2024** [IndiaAi.Gov]: [IBM showcased GenAI’s potential to reshape business automation at Think 2024](https://indiaai.gov.in/article/ibm-showcased-genai-s-potential-to-reshape-business-automation-at-think-2024)
 
-- **June 4, 2024**: [Tiny Time Mixers(TTMs) [SubStack]: Powerful Zero/Few-Shot Forecasting Models by IBM](https://aihorizonforecast.substack.com/p/tiny-time-mixersttms-powerful-zerofew)
+- **June 4, 2024 [SubStack]**: [Tiny Time Mixers(TTMs): Powerful Zero/Few-Shot Forecasting Models by IBM](https://aihorizonforecast.substack.com/p/tiny-time-mixersttms-powerful-zerofew)
 
 - **May 14, 2024 [Medium]**: [Predicting Venetian Lagoon Tide Levels with Multivariate Time Series Modeling](https://medium.com/@david.proietti_17/predicting-venetian-lagoon-tide-levels-with-multivariate-time-series-modeling-8bafdf229588)
 
