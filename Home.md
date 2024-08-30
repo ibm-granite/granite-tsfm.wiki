@@ -96,6 +96,7 @@ We sincerely thank all the blog authors for dedicating their valuable time to an
 
 ### From External Authors
 
+- **August 29, 2024** [IBM Improves Generative AI Forecasting Using Time, Not Just Attention](https://www.forbes.com/sites/tiriasresearch/2024/08/29/ibm-improves-generative-ai-forecasting-using-time-not-just-attention/)
 - **August 28, 2024**: [Exclusive: IBM Explains New ‘TinyTimeMixer’ AI](https://www.techopedia.com/exclusive-ibm-explains-new-tinytimemixer-ai)
 
 - **August 23, 2024**: [IBM reveals why its "tiny" AI models punch well above their weight](https://www.thestack.technology/ibm-tiny-time-mixer-ai/)
