@@ -80,7 +80,9 @@ In this section, we highlight the papers, blogs, pre-trained models, and open-so
 
 We sincerely thank all the blog authors for dedicating their valuable time to analyzing and exploring our TSFM models. The analysis and conclusions presented are entirely the work of the respective authors.
 
-### IBM Research blogs
+### IBM Research articles
+
+- **August 30, 2024**: https://www.ibm.com/granite/docs/models/time-series
 
 - **August 28, 2024**: [IBM Developer Blog](https://developer.ibm.com/tutorials/awb-foundation-model-time-series-forecasting/)
 - **June 4, 2024**: [At Think, IBM showed how generative AI is set to take automation to another level](https://research.ibm.com/blog/automation-think-generative-ai)
