@@ -1,4 +1,4 @@
-# Time Series Foundation Models (TSFM)
+# Granite Time Series Foundation Models (TSFM)
 
 In this section, we highlight the papers, blogs, pre-trained models, and open-source codes from IBM Research's TSFM group.
 
