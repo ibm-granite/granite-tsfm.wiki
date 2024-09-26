@@ -3,7 +3,9 @@
 In this section, we highlight the papers, blogs, pre-trained models, and open-source codes from IBM Research's TSFM group.
 
 
-<p style="color:red; font-size:20px;"><blink>Recent News: Granite TTM has been accepted in NeurIPS 2024!!</blink></p>
+<p style="color:blue; font-size:20px;"><blink>Recent News: Granite TTM has been accepted in NeurIPS 2024!!</blink></p>
+
+
 <div align="center">
 
 <table>
