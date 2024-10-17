@@ -86,6 +86,8 @@ We sincerely thank all the blog authors for dedicating their valuable time to an
 
 ### IBM Research articles
 
+- **October 17, 2024**: https://www.linkedin.com/pulse/introducing-ibm-tiny-time-mixer-new-era-forecasting-rodrigo-andrade-qaxqc
+
 - **August 30, 2024**: https://www.ibm.com/granite/docs/models/time-series
 
 - **August 28, 2024**: [IBM Developer Blog](https://developer.ibm.com/tutorials/awb-foundation-model-time-series-forecasting/)
