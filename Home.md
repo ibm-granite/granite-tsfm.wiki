@@ -106,7 +106,7 @@ We sincerely thank all the blog authors for dedicating their valuable time to an
 
 ### External Blogs/Media/Articles
 
-- **September 30, 2024:** [Introduction to Granite TTM: Revolutionizing Time Series Forecasting]https://medium.com/@durgesh.chalvadi1/introduction-to-granite-tinytimemixers-ttms-revolutionizing-time-series-forecasting-a90dd9bf55e3 
+- **September 30, 2024:** [Introduction to Granite TTM: Revolutionizing Time Series Forecasting](https://medium.com/@durgesh.chalvadi1/introduction-to-granite-tinytimemixers-ttms-revolutionizing-time-series-forecasting-a90dd9bf55e3)
 
 - **August 29, 2024 [Forbes]:** [IBM Improves Generative AI Forecasting Using Time, Not Just Attention](https://www.forbes.com/sites/tiriasresearch/2024/08/29/ibm-improves-generative-ai-forecasting-using-time-not-just-attention/)
 
