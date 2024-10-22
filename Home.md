@@ -86,6 +86,8 @@ We sincerely thank all the blog authors for dedicating their valuable time to an
 
 ### IBM Research articles
 
+- **September 3 2024**: https://www.ibm.com/blog/time-series-forecasting/
+
 - **October 17, 2024**: https://www.linkedin.com/pulse/introducing-ibm-tiny-time-mixer-new-era-forecasting-rodrigo-andrade-qaxqc
 
 - **August 30, 2024**: https://www.ibm.com/granite/docs/models/time-series
