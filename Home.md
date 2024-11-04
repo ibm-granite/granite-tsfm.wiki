@@ -32,7 +32,7 @@ In this section, we highlight the papers, blogs, pre-trained models, and open-so
 
 ### Pre-trained models
 1. **TinyTimeMixer (TTM):** https://huggingface.co/ibm-granite/granite-timeseries-ttm-v1  
-🚀 _**Downloads: 1.1 Million+, Likes: 148**_ (as of 26 Aug 2024) 🚀
+🚀 _**Downloads: 2 Million+, Likes: 210**_ (as of Nov 1 2024) 🚀
 
 ### Architectures
 1. **PatchTSMixer:** https://huggingface.co/docs/transformers/en/model_doc/patchtsmixer
