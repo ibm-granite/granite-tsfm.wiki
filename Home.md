@@ -148,11 +148,11 @@ We sincerely thank all the tutors for dedicating their valuable time to analyzin
 <!-- 1. [PatchTST — A Step Forward in Time Series Forecasting (June 24, 2023)](https://pub.towardsai.net/patchtst-a-step-forward-in-time-series-forecasting-13a8e8f53feb) -->
 
 ## Model-wise List of Opensource Implementations
-🚀 _**Stars: 2500+, Forks: 480+**_ (as of 26 Aug 2024) 🚀
+🚀 _**Stars: 2600+, Forks: 500+**_ (as of 26 Aug 2024) 🚀
 
 | Model   | Repository   | Stars | Forks | Comment |
 |------------|------------|------------|------------|------------|
-| TTM   | [granite-tsfm](https://github.com/ibm-granite/granite-tsfm)   | 319 | 160 | From the Authors   | 
+| TTM   | [granite-tsfm](https://github.com/ibm-granite/granite-tsfm)   | 406 | 178 | From the Authors   | 
 | TTM   | [sktime](https://www.sktime.net/en/latest/api_reference/auto_generated/sktime.forecasting.ttm.TinyTimeMixerForecaster.html) | -- | -- | -- |
 | PatchTSMixer | [HuggingFace](https://huggingface.co/docs/transformers/en/model_doc/patchtsmixer) | -- | -- | From the Authors |
 | PatchTST | [HuggingFace](https://huggingface.co/docs/transformers/en/model_doc/patchtst) | -- | -- | From the Authors |
