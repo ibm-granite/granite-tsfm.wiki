@@ -16,7 +16,7 @@ In this section, we highlight the papers, blogs, pre-trained models, and open-so
     <td align="center"><strong style="font-size: 24px; color: #333;">Blogs/Media/Articles</strong></td>
   </tr>
   <tr>
-    <td align="center"><img src="https://img.shields.io/badge/2 Million+-000000?style=for-the-badge&logo=hack-the-box&logoColor=white" alt="Downloads"></td>
+    <td align="center"><img src="https://img.shields.io/badge/3 Million+-000000?style=for-the-badge&logo=hack-the-box&logoColor=white" alt="Downloads"></td>
     <td align="center"><img src="https://img.shields.io/badge/2500+-2F4F4F?style=for-the-badge&logo=starship&logoColor=white" alt="Stars"></td>
     <td align="center"><img src="https://img.shields.io/badge/480+-4B0082?style=for-the-badge&logo=github&logoColor=white" alt="Forks"></td>
     <td align="center"><img src="https://img.shields.io/badge/1700+-8B0000?style=for-the-badge&logo=read-the-docs&logoColor=white" alt="Citations"></td>
