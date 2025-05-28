@@ -67,6 +67,8 @@ In this section, we highlight the papers, blogs, pre-trained models, and open-so
 
 1. **ConCerNet:** Zhang, W., Weng, T.W., Das, S., Megretski, A., Daniel, L. and Nguyen, L.M. [_ConCerNet: A Contrastive Learning Based Framework for Automated Conservation Law Discovery and Trustworthy Dynamical System Prediction._](https://proceedings.mlr.press/v202/zhang23ao/zhang23ao.pdf) In ICML 2023. **(citations: 3)**
 
+1. **InterpGN:** Wen, Y., Ma, T., Luss, R., Bhattacharjya, D., Fokoue, A., & Julius, A. A. [_Shedding light on time series classification using interpretability gated networks._](https://openreview.net/pdf?id=n34taxF0TC) In ICLR 2025. **(citations: 1)**
+
 ## Preprints
 
 1. Trang H. Tran, Lam M. Nguyen, Kyongmin Yeo, Nam Nguyen, Dzung Phan, Roman Vaculin, Jayant Kalagnanam. [_An End-to-End Time Series Model for Simultaneous Imputation and Forecast._](https://arxiv.org/abs/2306.00778) arXiv preprint 2023.
