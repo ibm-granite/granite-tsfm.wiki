@@ -166,6 +166,6 @@ We sincerely thank all the tutors for dedicating their valuable time to analyzin
 | PatchTST | [Nixtla](https://nixtla.github.io/neuralforecast/models.patchtst.html) | -- | -- | -- |
 | PatchTST | [yuqinie98/PatchTST](https://github.com/yuqinie98/PatchTST) | 2k | 333 | From the authors |
 | TST | [tsai](https://timeseriesai.github.io/tsai/models.tst.html) | -- | -- | -- |
-| TST | [mvts_transformer]() | 827 | 177 | From the authors |
+| TST | [mvts_transformer](https://github.com/gzerveas/mvts_transformer) | 827 | 177 | From the authors |
 
 [-- indicates that our model is included in the library, but there is currently no capability to track stars at the individual model level.]
