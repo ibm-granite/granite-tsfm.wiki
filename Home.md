@@ -16,11 +16,11 @@ In this section, we highlight the papers, blogs, pre-trained models, and open-so
     <td align="center"><strong style="font-size: 24px; color: #333;">Blogs/Media/Articles</strong></td>
   </tr>
   <tr>
-    <td align="center"><img src="https://img.shields.io/badge/3 Million+-000000?style=for-the-badge&logo=hack-the-box&logoColor=white" alt="Downloads"></td>
-    <td align="center"><img src="https://img.shields.io/badge/2500+-2F4F4F?style=for-the-badge&logo=starship&logoColor=white" alt="Stars"></td>
-    <td align="center"><img src="https://img.shields.io/badge/480+-4B0082?style=for-the-badge&logo=github&logoColor=white" alt="Forks"></td>
-    <td align="center"><img src="https://img.shields.io/badge/1700+-8B0000?style=for-the-badge&logo=read-the-docs&logoColor=white" alt="Citations"></td>
-    <td align="center"><img src="https://img.shields.io/badge/15-4682B4?style=for-the-badge&logo=blogger&logoColor=white" alt="Blogs"></td>
+    <td align="center"><img src="https://img.shields.io/badge/15 Million+-000000?style=for-the-badge&logo=hack-the-box&logoColor=white" alt="Downloads"></td>
+    <td align="center"><img src="https://img.shields.io/badge/3400+-2F4F4F?style=for-the-badge&logo=starship&logoColor=white" alt="Stars"></td>
+    <td align="center"><img src="https://img.shields.io/badge/700+-4B0082?style=for-the-badge&logo=github&logoColor=white" alt="Forks"></td>
+    <td align="center"><img src="https://img.shields.io/badge/3500+-8B0000?style=for-the-badge&logo=read-the-docs&logoColor=white" alt="Citations"></td>
+    <td align="center"><img src="https://img.shields.io/badge/15+-4682B4?style=for-the-badge&logo=blogger&logoColor=white" alt="Blogs"></td>
   </tr>
 </table>
 
@@ -31,8 +31,10 @@ In this section, we highlight the papers, blogs, pre-trained models, and open-so
 ## HuggingFace releases
 
 ### Pre-trained models
-1. **TinyTimeMixer (TTM):** https://huggingface.co/ibm-granite/granite-timeseries-ttm-v1  
-🚀 _**Downloads: 2 Million+, Likes: 210**_ (as of Nov 1 2024) 🚀
+1. **TinyTimeMixer(TTM)-R2:** https://huggingface.co/ibm-granite/granite-timeseries-ttm-r2  
+🚀 _**Downloads: 2 Million+, Likes: 101**_ (as of May 2025) 🚀
+1. **TinyTimeMixer(TTM)-R1:** https://huggingface.co/ibm-granite/granite-timeseries-ttm-r1  
+🚀 _**Downloads: 13 Million+, Likes: 295**_ (as of May 2025) 🚀
 
 ### Architectures
 1. **PatchTSMixer:** https://huggingface.co/docs/transformers/en/model_doc/patchtsmixer
@@ -42,30 +44,30 @@ In this section, we highlight the papers, blogs, pre-trained models, and open-so
 
 ## Publications
 
-4 KDD, 1 NeurIPS, 1 ICLR, 2 AAAI, 1 ICML.  
-🚀 _**Total citations: 1700**_ (as of 26 Aug 2024). 🚀
+4 KDD, 2 NeurIPS, 1 ICLR, 2 AAAI, 1 ICML.  
+🚀 _**Total citations: 3532**_ (as of May 2025). 🚀
 
-1. **TST:** Zerveas, G., Jayaraman, S., Patel, D., Bhamidipaty, A., & Eickhoff, C. [_A transformer-based framework for multivariate time series representation learning._](https://arxiv.org/abs/2010.02803) In KDD 2021. **(citations: 840)**
+1. **PatchTST:** Nie, Y., Nguyen, N. H., Sinthong, P., & Kalagnanam, J. (2022). [_A Time Series is Worth 64 Words: Long-term Forecasting with Transformers._](https://arxiv.org/abs/2211.14730) ICLR 2023. **(citations: 1,884)**
 
-1. **PatchTST:** Nie, Y., Nguyen, N. H., Sinthong, P., & Kalagnanam, J. (2022). [_A Time Series is Worth 64 Words: Long-term Forecasting with Transformers._](https://arxiv.org/abs/2211.14730) ICLR 2023. **(citations: 656)**
+1. **TST:** Zerveas, G., Jayaraman, S., Patel, D., Bhamidipaty, A., & Eickhoff, C. [_A transformer-based framework for multivariate time series representation learning._](https://arxiv.org/abs/2010.02803) In KDD 2021. **(citations: 1,213)**
 
-1. **PatchTSMixer:** Ekambaram, V., Jati, A., Nguyen, N., Sinthong, P., & Kalagnanam, J. [_TSMixer: Lightweight MLP-Mixer Model for Multivariate Time Series Forecasting._](https://arxiv.org/abs/2306.09364) In KDD 2023. **(citations: 59)**
+1. **PatchTSMixer:** Ekambaram, V., Jati, A., Nguyen, N., Sinthong, P., & Kalagnanam, J. [_TSMixer: Lightweight MLP-Mixer Model for Multivariate Time Series Forecasting._](https://arxiv.org/abs/2306.09364) In KDD 2023. **(citations: 197)**
 
-1. **NPF:** Ekambaram, V., Manglik, K., Mukherjee, S., Sajja, S. S. K., Dwivedi, S., & Raykar, V. [_Attention based multi-modal new product sales time-series forecasting._](https://dl.acm.org/doi/10.1145/3394486.3403362) In KDD 2020. **(citations: 68)**
+1. **TLAE:** Nguyen, N., & Quanz, B. [_Temporal latent auto-encoder: A method for probabilistic multivariate time series forecasting._](https://arxiv.org/abs/2101.10460) AAAI 2021. **(citations: 94)**
 
-1. **TLAE:** Nguyen, N., & Quanz, B. [_Temporal latent auto-encoder: A method for probabilistic multivariate time series forecasting._](https://arxiv.org/abs/2101.10460) AAAI 2021. **(citations: 67)**
+1. **NPF:** Ekambaram, V., Manglik, K., Mukherjee, S., Sajja, S. S. K., Dwivedi, S., & Raykar, V. [_Attention based multi-modal new product sales time-series forecasting._](https://dl.acm.org/doi/10.1145/3394486.3403362) In KDD 2020. **(citations: 87)**
 
-1. **TTM:** Ekambaram, V., Jati, A., Nguyen, N.H., Dayama, P., Reddy, C., Gifford, W.M. and Kalagnanam, J., [_Tiny Time Mixers (TTMs): Fast Pre-trained Models for Enhanced Zero/Few-Shot Forecasting of Multivariate Time Series._](https://arxiv.org/abs/2401.03955), NeurIPS 2024. **(citations: 10)**
+1. **TTM:** Ekambaram, V., Jati, A., Nguyen, N.H., Dayama, P., Reddy, C., Gifford, W.M. and Kalagnanam, J., [_Tiny Time Mixers (TTMs): Fast Pre-trained Models for Enhanced Zero/Few-Shot Forecasting of Multivariate Time Series._](https://arxiv.org/abs/2401.03955), NeurIPS 2024. **(citations: 35)**
+
+1. **AutoMixer:** Palaskar, S., Ekambaram, V., Jati, A., Gantayat, N., Saha, A., Nagar, S., Nguyen, N.H., Dayama, P., Sindhgatta, R., Mohapatra, P. and Kumar, H. [_Automixer for improved multivariate time-series forecasting on business and it observability data._](https://ojs.aaai.org/index.php/AAAI/article/view/30336) In AAAI 2024. **(citations: 10)**
 
 1. **HPRO:** Jati, A., Ekambaram, V., Pal, S., Quanz, B., Gifford, W.M., Harsha, P., Siegel, S., Mukherjee, S. and Narayanaswami, C. [_Hierarchical proxy modeling for improved HPO in time series forecasting._](https://dl.acm.org/doi/abs/10.1145/3580305.3599378) In KDD 2023. **(citations: 6)**
 
-1. **AutoMixer:** Palaskar, S., Ekambaram, V., Jati, A., Gantayat, N., Saha, A., Nagar, S., Nguyen, N.H., Dayama, P., Sindhgatta, R., Mohapatra, P. and Kumar, H. [_Automixer for improved multivariate time-series forecasting on business and it observability data._](https://ojs.aaai.org/index.php/AAAI/article/view/30336) In AAAI 2024. **(citations: 3)**
+1. **VQShape:** Wen, Y., Ma, T., Weng, L., Nguyen, L., and Julius, A. A. [_Abstracted shapes as tokens-a generalizable and interpretable model for time-series classification._](https://proceedings.neurips.cc/paper_files/paper/2024/file/a7c57c8942b7d2adba1ac615ba0e60b9-Paper-Conference.pdf) In NeurIPS 2024. **(citations: 3)**
 
-1. **ConCerNet:** Zhang, W., Weng, T.W., Das, S., Megretski, A., Daniel, L. and Nguyen, L.M. [_ConCerNet: A Contrastive Learning Based Framework for Automated Conservation Law Discovery and Trustworthy Dynamical System Prediction._](https://proceedings.mlr.press/v202/zhang23ao/zhang23ao.pdf) In ICML 2023. **(citations: 1)**
+1. **ConCerNet:** Zhang, W., Weng, T.W., Das, S., Megretski, A., Daniel, L. and Nguyen, L.M. [_ConCerNet: A Contrastive Learning Based Framework for Automated Conservation Law Discovery and Trustworthy Dynamical System Prediction._](https://proceedings.mlr.press/v202/zhang23ao/zhang23ao.pdf) In ICML 2023. **(citations: 3)**
 
 ## Preprints
-
-
 
 1. Trang H. Tran, Lam M. Nguyen, Kyongmin Yeo, Nam Nguyen, Dzung Phan, Roman Vaculin, Jayant Kalagnanam. [_An End-to-End Time Series Model for Simultaneous Imputation and Forecast._](https://arxiv.org/abs/2306.00778) arXiv preprint 2023.
 
@@ -73,6 +75,8 @@ In this section, we highlight the papers, blogs, pre-trained models, and open-so
 
 
 ## Workshops/Invited Talks/Tutorials
+
+1. Arindam Jati, [_TTMs: Lightweight and Fast Foundation Models for Forecasting_](https://www.linkedin.com/events/arindamjati-ttms-lightweightand7268730993925099521/). Presented at [SKTIME](https://www.sktime.net/en/stable/) Meetup.
 
 1. Arindam Jati, Vijay Ekambaram, Pankaj Dayama, Nam H. Nguyen,Jayant Kalagnanam. [_Light-Weight Pre-Trained Mixer Models For Effective Transfer Learning In Multivariate Time Series Forecasting_](https://whova.com/embedded/session/a1FSCBNUVSoDe3YGmt0K2B2OQAm5arkz%401l4TJaUYuc%3D/3894088/?widget=primary). Presented at the 44th International Symposium on Forecasting (ISF), 2024, held at Dijon, France.
 
@@ -150,18 +154,18 @@ We sincerely thank all the tutors for dedicating their valuable time to analyzin
 <!-- 1. [PatchTST — A Step Forward in Time Series Forecasting (June 24, 2023)](https://pub.towardsai.net/patchtst-a-step-forward-in-time-series-forecasting-13a8e8f53feb) -->
 
 ## Model-wise List of Opensource Implementations
-🚀 _**Stars: 2600+, Forks: 500+**_ (as of 26 Aug 2024) 🚀
+🚀 _**Stars: 3400+, Forks: 700+**_ (as of May 2025) 🚀
 
 | Model   | Repository   | Stars | Forks | Comment |
 |------------|------------|------------|------------|------------|
-| TTM   | [granite-tsfm](https://github.com/ibm-granite/granite-tsfm)   | 406 | 178 | From the Authors   | 
+| TTM   | [granite-tsfm](https://github.com/ibm-granite/granite-tsfm)   | 591 | 216 | From the Authors   | 
 | TTM   | [sktime](https://www.sktime.net/en/latest/api_reference/auto_generated/sktime.forecasting.ttm.TinyTimeMixerForecaster.html) | -- | -- | -- |
 | PatchTSMixer | [HuggingFace](https://huggingface.co/docs/transformers/en/model_doc/patchtsmixer) | -- | -- | From the Authors |
 | PatchTST | [HuggingFace](https://huggingface.co/docs/transformers/en/model_doc/patchtst) | -- | -- | From the Authors |
 | PatchTST | [GluonTS](https://ts.gluon.ai/stable/api/gluonts/gluonts.torch.model.patch_tst.html) | -- | -- | -- |
 | PatchTST | [Nixtla](https://nixtla.github.io/neuralforecast/models.patchtst.html) | -- | -- | -- |
-| PatchTST | [yuqinie98/PatchTST](https://github.com/yuqinie98/PatchTST) | 1.5k | 256 | From the authors |
+| PatchTST | [yuqinie98/PatchTST](https://github.com/yuqinie98/PatchTST) | 2k | 333 | From the authors |
 | TST | [tsai](https://timeseriesai.github.io/tsai/models.tst.html) | -- | -- | -- |
-| TST | [mvts_transformer]() | 734 | 171 | From the authors |
+| TST | [mvts_transformer]() | 827 | 177 | From the authors |
 
 [-- indicates that our model is included in the library, but there is currently no capability to track stars at the individual model level.]
