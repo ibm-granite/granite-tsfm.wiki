@@ -20,7 +20,7 @@ In this section, we highlight the papers, blogs, pre-trained models, and open-so
     <td align="center"><img src="https://img.shields.io/badge/3400+-2F4F4F?style=for-the-badge&logo=starship&logoColor=white" alt="Stars"></td>
     <td align="center"><img src="https://img.shields.io/badge/700+-4B0082?style=for-the-badge&logo=github&logoColor=white" alt="Forks"></td>
     <td align="center"><img src="https://img.shields.io/badge/3500+-8B0000?style=for-the-badge&logo=read-the-docs&logoColor=white" alt="Citations"></td>
-    <td align="center"><img src="https://img.shields.io/badge/15+-4682B4?style=for-the-badge&logo=blogger&logoColor=white" alt="Blogs"></td>
+    <td align="center"><img src="https://img.shields.io/badge/20+-4682B4?style=for-the-badge&logo=blogger&logoColor=white" alt="Blogs"></td>
   </tr>
 </table>
 
