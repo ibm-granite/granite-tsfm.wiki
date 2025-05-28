@@ -44,7 +44,7 @@ In this section, we highlight the papers, blogs, pre-trained models, and open-so
 
 ## Publications
 
-4 KDD, 2 NeurIPS, 1 ICLR, 2 AAAI, 1 ICML.  
+4 KDD, 2 NeurIPS, 2 ICLR, 2 AAAI, 1 ICML.  
 🚀 _**Total citations: 3532**_ (as of May 2025). 🚀
 
 1. **PatchTST:** Nie, Y., Nguyen, N. H., Sinthong, P., & Kalagnanam, J. (2022). [_A Time Series is Worth 64 Words: Long-term Forecasting with Transformers._](https://arxiv.org/abs/2211.14730) ICLR 2023. **(citations: 1,884)**
