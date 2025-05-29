@@ -77,6 +77,8 @@ In this section, we highlight the papers, blogs, pre-trained models, and open-so
 
 1. Vu, B., Nguyen, H., Nguyen, Q. M., Le, D., Pham, H., Le Nguyen, P., & Nguyen, L. M. (2025, April). [_Foundation Model and Temporal Priors-guided Transductive Few-shot Action Recognition._](https://ieeexplore.ieee.org/abstract/document/10888090), In IEEE ICASSP 2025.
 
+1. D. Bhattacharya, S. Mukherjee, C. Kamanchi, V. Ekambaram, A. Jati and P. Dayama (2025, April). [_Towards Unbiased Evaluation of Time-series Anomaly Detector._](https://ieeexplore.ieee.org/abstract/document/10890568), In IEEE ICASSP 2025.
+
 ## Preprints
 
 1. Trang H. Tran, Lam M. Nguyen, Kyongmin Yeo, Nam Nguyen, Dzung Phan, Roman Vaculin, Jayant Kalagnanam. [_An End-to-End Time Series Model for Simultaneous Imputation and Forecast._](https://arxiv.org/abs/2306.00778) arXiv preprint 2023.
