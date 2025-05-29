@@ -44,7 +44,7 @@ In this section, we highlight the papers, blogs, pre-trained models, and open-so
 
 ## Publications
 
-4 KDD, 2 NeurIPS, 2 ICLR, 2 AAAI, 1 ICML.  
+4 KDD, 2 NeurIPS, 2 ICLR, 2 AAAI, 1 ICML, 3 ICASSP, 1 ICDM.  
 🚀 _**Total citations: 3532**_ (as of May 2025). 🚀
 
 1. **PatchTST:** Nie, Y., Nguyen, N. H., Sinthong, P., & Kalagnanam, J. (2022). [_A Time Series is Worth 64 Words: Long-term Forecasting with Transformers._](https://arxiv.org/abs/2211.14730) ICLR 2023. **(citations: 1,884)**
@@ -68,6 +68,14 @@ In this section, we highlight the papers, blogs, pre-trained models, and open-so
 1. **ConCerNet:** Zhang, W., Weng, T.W., Das, S., Megretski, A., Daniel, L. and Nguyen, L.M. [_ConCerNet: A Contrastive Learning Based Framework for Automated Conservation Law Discovery and Trustworthy Dynamical System Prediction._](https://proceedings.mlr.press/v202/zhang23ao/zhang23ao.pdf) In ICML 2023. **(citations: 3)**
 
 1. **InterpGN:** Wen, Y., Ma, T., Luss, R., Bhattacharjya, D., Fokoue, A., & Julius, A. A. [_Shedding light on time series classification using interpretability gated networks._](https://openreview.net/pdf?id=n34taxF0TC) In ICLR 2025. **(citations: 1)**
+
+1. Nguyen, Q. M., Nguyen, L. M., & Das, S. [_Correlated Attention in Transformers for Multivariate Time Series._](https://arxiv.org/pdf/2311.11959), In IEEE ICASSP 2025. **(citations: 1)**
+
+1. Nguyen, D. A., Tran, T. H., Pham, H. H., Le Nguyen, P., & Nguyen, L. M. [_Improving Time Series Encoding with Noise-Aware Self-Supervised Learning and an Efficient Encoder._](https://arxiv.org/pdf/2306.06579) In IEEE ICDM 2024.
+
+1. Zhang, W., Das, S., Nguyen, L. M., & Daniel, L. [_Dilated Convolution for Time Series Learning._](https://ieeexplore.ieee.org/abstract/document/10887837), In IEEE ICASSP 2025.
+
+1. Vu, B., Nguyen, H., Nguyen, Q. M., Le, D., Pham, H., Le Nguyen, P., & Nguyen, L. M. (2025, April). [_Foundation Model and Temporal Priors-guided Transductive Few-shot Action Recognition._](https://ieeexplore.ieee.org/abstract/document/10888090), In IEEE ICASSP 2025.
 
 ## Preprints
 
