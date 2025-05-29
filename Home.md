@@ -96,6 +96,8 @@ In this section, we highlight the papers, blogs, pre-trained models, and open-so
 
 1. Lam M. Nguyen, Trang H. Tran, Wang Zhang, Subhro Das, Tsui-Wei Weng. _When Machine Learning meets Dynamical Systems: Theory and Applications_. Workshop at The 37th Conference on Artificial Intelligence (AAAI 2023).
 
+1. D. Bhattacharya, S. Mukherjee, C. Kamanchi, V. Ekambaram, A. Jati and P. Dayama. [_Towards Unbiased Evaluation of Time-series Anomaly Detector._](https://openreview.net/forum?id=CseY9pxbsN), Presented at NeurIPS 2024 TSALM Workshop (2024, December).
+
 ## Blogs, Media and News Articles
 
 We sincerely thank all the blog authors for dedicating their valuable time to analyzing and exploring our TSFM models. The analysis and conclusions presented are entirely the work of the respective authors.
