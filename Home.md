@@ -16,7 +16,7 @@ In this section, we highlight the papers, blogs, pre-trained models, and open-so
     <td align="center"><strong style="font-size: 24px; color: #333;">Blogs/Media/Articles</strong></td>
   </tr>
   <tr>
-    <td align="center"><img src="https://img.shields.io/badge/15 Million+-000000?style=for-the-badge&logo=hack-the-box&logoColor=white" alt="Downloads"></td>
+    <td align="center"><img src="https://img.shields.io/badge/23 Million+-000000?style=for-the-badge&logo=hack-the-box&logoColor=white" alt="Downloads"></td>
     <td align="center"><img src="https://img.shields.io/badge/3400+-2F4F4F?style=for-the-badge&logo=starship&logoColor=white" alt="Stars"></td>
     <td align="center"><img src="https://img.shields.io/badge/700+-4B0082?style=for-the-badge&logo=github&logoColor=white" alt="Forks"></td>
     <td align="center"><img src="https://img.shields.io/badge/3500+-8B0000?style=for-the-badge&logo=read-the-docs&logoColor=white" alt="Citations"></td>
@@ -26,15 +26,17 @@ In this section, we highlight the papers, blogs, pre-trained models, and open-so
 
 </div>
 
-<H3>Recent News: Granite TTM has been accepted in NeurIPS 2024!! </H3>
 
 ## HuggingFace releases
 
 ### Pre-trained models
 1. **TinyTimeMixer(TTM)-R2:** https://huggingface.co/ibm-granite/granite-timeseries-ttm-r2  
-🚀 _**Downloads: 2 Million+, Likes: 101**_ (as of May 2025) 🚀
+🚀 _**Downloads: 7.7 Million+, Likes: 118**_ (as of Sep 2025) 🚀
 1. **TinyTimeMixer(TTM)-R1:** https://huggingface.co/ibm-granite/granite-timeseries-ttm-r1  
-🚀 _**Downloads: 13 Million+, Likes: 295**_ (as of May 2025) 🚀
+🚀 _**Downloads: 15 Million+, Likes: 307**_ (as of Sep 2025) 🚀
+
+New Release (Aug 2025): **TSPulse-R1:** https://huggingface.co/ibm-granite/granite-timeseries-tspulse-r1 
+🚀 _**Downloads: 0.3 Million, Likes: 18**_ (as of Sep 2025) 🚀
 
 ### Architectures
 1. **PatchTSMixer:** https://huggingface.co/docs/transformers/en/model_doc/patchtsmixer
@@ -172,7 +174,7 @@ We sincerely thank all the tutors for dedicating their valuable time to analyzin
 
 | Model   | Repository   | Stars | Forks | Comment |
 |------------|------------|------------|------------|------------|
-| TTM   | [granite-tsfm](https://github.com/ibm-granite/granite-tsfm)   | 591 | 216 | From the Authors   | 
+| TTM   | [granite-tsfm](https://github.com/ibm-granite/granite-tsfm)   | 673 | 239 | From the Authors   | 
 | TTM   | [sktime](https://www.sktime.net/en/latest/api_reference/auto_generated/sktime.forecasting.ttm.TinyTimeMixerForecaster.html) | -- | -- | -- |
 | PatchTSMixer | [HuggingFace](https://huggingface.co/docs/transformers/en/model_doc/patchtsmixer) | -- | -- | From the Authors |
 | PatchTST | [HuggingFace](https://huggingface.co/docs/transformers/en/model_doc/patchtst) | -- | -- | From the Authors |
