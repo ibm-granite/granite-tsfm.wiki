@@ -170,18 +170,18 @@ We sincerely thank all the tutors for dedicating their valuable time to analyzin
 <!-- 1. [PatchTST — A Step Forward in Time Series Forecasting (June 24, 2023)](https://pub.towardsai.net/patchtst-a-step-forward-in-time-series-forecasting-13a8e8f53feb) -->
 
 ## Model-wise List of Opensource Implementations
-🚀 _**Stars: 3400+, Forks: 700+**_ (as of May 2025) 🚀
+🚀 _**Stars: 3761, Forks: 814**_ (as of Oct 2025) 🚀
 
 | Model   | Repository   | Stars | Forks | Comment |
 |------------|------------|------------|------------|------------|
-| TTM   | [granite-tsfm](https://github.com/ibm-granite/granite-tsfm)   | 673 | 239 | From the Authors   | 
+| TTM   | [granite-tsfm](https://github.com/ibm-granite/granite-tsfm)   | 709 | 248 | From the Authors   | 
 | TTM   | [sktime](https://www.sktime.net/en/latest/api_reference/auto_generated/sktime.forecasting.ttm.TinyTimeMixerForecaster.html) | -- | -- | -- |
 | PatchTSMixer | [HuggingFace](https://huggingface.co/docs/transformers/en/model_doc/patchtsmixer) | -- | -- | From the Authors |
 | PatchTST | [HuggingFace](https://huggingface.co/docs/transformers/en/model_doc/patchtst) | -- | -- | From the Authors |
 | PatchTST | [GluonTS](https://ts.gluon.ai/stable/api/gluonts/gluonts.torch.model.patch_tst.html) | -- | -- | -- |
 | PatchTST | [Nixtla](https://nixtla.github.io/neuralforecast/models.patchtst.html) | -- | -- | -- |
-| PatchTST | [yuqinie98/PatchTST](https://github.com/yuqinie98/PatchTST) | 2k | 333 | From the authors |
+| PatchTST | [yuqinie98/PatchTST](https://github.com/yuqinie98/PatchTST) | 2.2k | 376 | From the authors |
 | TST | [tsai](https://timeseriesai.github.io/tsai/models.tst.html) | -- | -- | -- |
-| TST | [mvts_transformer](https://github.com/gzerveas/mvts_transformer) | 827 | 177 | From the authors |
+| TST | [mvts_transformer](https://github.com/gzerveas/mvts_transformer) | 852 | 190 | From the authors |
 
 [-- indicates that our model is included in the library, but there is currently no capability to track stars at the individual model level.]
